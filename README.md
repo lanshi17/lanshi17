@@ -10,8 +10,8 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 
 <!-- NOW:START -->
 - **[AlgoCoach](https://github.com/lanshi17/AlgoCoach)** — 本地优先的 OI/xCPC 算法训练工作台：AgentScope + ReMe AI 教练、Monaco 编辑器、LeetCode 判题、Chroma 知识库与 Remotion 动画。 `TypeScript`
+- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
 - **[PubMedBERT-case_only](https://github.com/lanshi17/PubMedBERT-case_only)** — No description yet. `Python`
-- **[lanshi17_js](https://github.com/lanshi17/lanshi17_js)** — No description yet. `JavaScript`
 <!-- NOW:END -->
 
 ## Selected work
