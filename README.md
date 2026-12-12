@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
-- **[pyjstage](https://github.com/lanshi17/pyjstage)** — No description yet. `Python`
-- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python · updated 2d ago`
-- **[PUMA](https://github.com/lanshi17/PUMA)** — PUMA · 产前超声多模态助手：工具接地的头围测量与选择性风险审计（含论文复现链）；仅后端服务（Spring Boot 入口 / Python 流水线 / Java SDK） `Python · updated 2d ago`
+- **[Model-Aware-Skill-Lifecycle-Platform](https://github.com/lanshi17/Model-Aware-Skill-Lifecycle-Platform)** — No description yet. ``
+- **[pyjstage](https://github.com/lanshi17/pyjstage)** — No description yet. `Python · updated 2d ago`
+- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python · updated 3d ago`
 <!-- NOW:END -->
 
 ## Selected work
