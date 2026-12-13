@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
+- **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Rust`
 - **[Model-Aware-Skill-Lifecycle-Platform](https://github.com/lanshi17/Model-Aware-Skill-Lifecycle-Platform)** — No description yet. ``
 - **[pyjstage](https://github.com/lanshi17/pyjstage)** — No description yet. `Python · updated 2d ago`
-- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python · updated 3d ago`
 <!-- NOW:END -->
 
 ## Selected work
