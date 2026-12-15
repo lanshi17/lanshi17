@@ -10,8 +10,8 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 
 <!-- NOW:START -->
 - **[Model-Aware-Skill-Lifecycle-Platform](https://github.com/lanshi17/Model-Aware-Skill-Lifecycle-Platform)** — No description yet. `Python`
-- **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Rust`
-- **[pyjstage](https://github.com/lanshi17/pyjstage)** — No description yet. `Python · updated 4d ago`
+- **[lanshi17_js](https://github.com/lanshi17/lanshi17_js)** — No description yet. `JavaScript`
+- **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Rust · updated 3d ago`
 <!-- NOW:END -->
 
 ## Selected work
