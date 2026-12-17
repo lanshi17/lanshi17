@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
-- **[Model-Aware-Skill-Lifecycle-Platform](https://github.com/lanshi17/Model-Aware-Skill-Lifecycle-Platform)** — No description yet. `Python`
-- **[lanshi17_js](https://github.com/lanshi17/lanshi17_js)** — No description yet. `JavaScript`
-- **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Rust · updated 3d ago`
+- **[SkillRegistry](https://github.com/lanshi17/SkillRegistry)** — No description yet. `Python`
+- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
+- **[lanshi17_js](https://github.com/lanshi17/lanshi17_js)** — No description yet. `JavaScript · updated 2d ago`
 <!-- NOW:END -->
 
 ## Selected work
