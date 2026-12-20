@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
-- **[SkillRegistry](https://github.com/lanshi17/SkillRegistry)** — No description yet. `Python`
-- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python · updated 2d ago`
-- **[lanshi17_js](https://github.com/lanshi17/lanshi17_js)** — No description yet. `JavaScript · updated 4d ago`
+- **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python`
+- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python`
+- **[SkillRegistry](https://github.com/lanshi17/SkillRegistry)** — Local-first, approval-gated platform for versioned Agent Skills and Workflows with multi-agent sync, evaluation, MCP/ACP interop, and AgentOpt-powere… `Python`
 <!-- NOW:END -->
 
 ## Selected work
@@ -19,9 +19,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 <!-- SELECTED:START -->
 | Project | Stack | What it does |
 | :-- | :-- | :-- |
+| [dsh-pi](https://github.com/lanshi17/dsh-pi) | TypeScript · Agent · LLM | Terminal console for a running dsh agent — send a ticket, watch the executor, pick commands from a palette. |
 | [shell-pool/shpool](https://github.com/shell-pool/shpool) | Rust | Think tmux, then aim... lower |
 | [Gloridust/WowType](https://github.com/Gloridust/WowType) | Rust | 像微信输入法一样顺手的Linux输入法：长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。 |
-| [dsh-pi](https://github.com/lanshi17/dsh-pi) | TypeScript · Agent · LLM | Terminal console for a running dsh agent — send a ticket, watch the executor, pick commands from a palette. |
 | [wechat-rs](https://github.com/lanshi17/wechat-rs) | Rust · Axum · Docker | 🚀 高性能微信公众号后端服务 — Rust + Axum 构建，一键部署，支持 PostgreSQL/Redis 存储，内置管理后台 |
 | [esengine/DeepSeek-Reasonix *(archived)*](https://github.com/esengine/DeepSeek-Reasonix) | Go · Agent · Agent Framework | A reliable coding agent for complex software engineering tasks. |
 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | TypeScript · AI Agents · Agent Workspace | Your AI workspace for models, agents, and productivity. |
