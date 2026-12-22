@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
+- **[ai-ops](https://github.com/lanshi17/ai-ops)** — No description yet. `Python`
 - **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python`
-- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python`
-- **[SkillRegistry](https://github.com/lanshi17/SkillRegistry)** — Local-first, approval-gated platform for versioned Agent Skills and Workflows with multi-agent sync, evaluation, MCP/ACP interop, and AgentOpt-powere… `Python`
+- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
 <!-- NOW:END -->
 
 ## Selected work
