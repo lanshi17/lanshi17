@@ -11,7 +11,7 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 <!-- NOW:START -->
 - **[ai-ops](https://github.com/lanshi17/ai-ops)** — No description yet. `Python`
 - **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
-- **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python`
+- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python`
 <!-- NOW:END -->
 
 ## Selected work
@@ -24,7 +24,7 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 | [Gloridust/WowType](https://github.com/Gloridust/WowType) | Rust | 像微信输入法一样顺手的Linux输入法：长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。 |
 | [wechat-rs](https://github.com/lanshi17/wechat-rs) | Rust · Axum · Docker | 🚀 高性能微信公众号后端服务 — Rust + Axum 构建，一键部署，支持 PostgreSQL/Redis 存储，内置管理后台 |
 | [esengine/DeepSeek-Reasonix *(archived)*](https://github.com/esengine/DeepSeek-Reasonix) | Go · Agent · Agent Framework | A reliable coding agent for complex software engineering tasks. |
-| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | TypeScript · AI Agents · Agent Workspace | Your AI workspace for models, agents, and productivity. |
+| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | TypeScript · Agent Workspace · AI Workspace | Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use. |
 <!-- SELECTED:END -->
 
 ## Writing
