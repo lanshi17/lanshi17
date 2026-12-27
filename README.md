@@ -10,8 +10,8 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 
 <!-- NOW:START -->
 - **[ai-ops](https://github.com/lanshi17/ai-ops)** — No description yet. `Python`
+- **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python`
 - **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
-- **[BTAE](https://github.com/lanshi17/BTAE)** — Bottom-Up Traceable Agentic Engineering `Python`
 <!-- NOW:END -->
 
 ## Selected work
