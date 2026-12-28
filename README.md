@@ -10,8 +10,8 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 
 <!-- NOW:START -->
 - **[ai-ops](https://github.com/lanshi17/ai-ops)** — No description yet. `Python`
+- **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Python`
 - **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python`
-- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
 <!-- NOW:END -->
 
 ## Selected work
