@@ -11,7 +11,7 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 <!-- NOW:START -->
 - **[ai-ops](https://github.com/lanshi17/ai-ops)** — No description yet. `Python`
 - **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Python`
-- **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python`
+- **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python · updated 2d ago`
 <!-- NOW:END -->
 
 ## Selected work
