@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
+- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
+- **[cpp-anything](https://github.com/lanshi17/cpp-anything)** — Rewrite your app in C++ (C++20/23), and prove it still behaves the same `C++`
 - **[ai-ops](https://github.com/lanshi17/ai-ops)** — No description yet. `Python`
-- **[DevLex](https://github.com/lanshi17/DevLex)** — No description yet. `Python`
-- **[EvalKit](https://github.com/lanshi17/EvalKit)** — No description yet. `Python · updated 2d ago`
 <!-- NOW:END -->
 
 ## Selected work
@@ -19,7 +19,7 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 <!-- SELECTED:START -->
 | Project | Stack | What it does |
 | :-- | :-- | :-- |
-| [dsh-pi](https://github.com/lanshi17/dsh-pi) | TypeScript · Agent · LLM | Terminal console for a running dsh agent — send a ticket, watch the executor, pick commands from a palette. |
+| [dsh-pi](https://github.com/lanshi17/dsh-pi) | C++ · Agent · LLM | Terminal console for a running dsh agent — send a ticket, watch the executor, pick commands from a palette. |
 | [shell-pool/shpool](https://github.com/shell-pool/shpool) | Rust | Think tmux, then aim... lower |
 | [Gloridust/WowType](https://github.com/Gloridust/WowType) | Rust | 像微信输入法一样顺手的Linux输入法：长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。 |
 | [wechat-rs](https://github.com/lanshi17/wechat-rs) | Rust · Axum · Docker | 🚀 高性能微信公众号后端服务 — Rust + Axum 构建，一键部署，支持 PostgreSQL/Redis 存储，内置管理后台 |
