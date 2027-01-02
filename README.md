@@ -9,9 +9,9 @@ CS graduate student at Central South University and Hunan Agricultural Universit
 ## Now
 
 <!-- NOW:START -->
-- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python`
-- **[PubMedBERT-case_only](https://github.com/lanshi17/PubMedBERT-case_only)** — No description yet. `Python`
-- **[oh-my-agent-sdk](https://github.com/lanshi17/oh-my-agent-sdk)** — No description yet. `Java`
+- **[PACE-RAG](https://github.com/lanshi17/PACE-RAG)** — Condition-constrained evidence retrieval and verifiable generation for prenatal ultrasound. `Python · updated 2d ago`
+- **[PubMedBERT-case_only](https://github.com/lanshi17/PubMedBERT-case_only)** — No description yet. `Python · updated 2d ago`
+- **[oh-my-agent-sdk](https://github.com/lanshi17/oh-my-agent-sdk)** — No description yet. `Java · updated 2d ago`
 <!-- NOW:END -->
 
 ## Selected work
